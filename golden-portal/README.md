@@ -1,16 +1,48 @@
-# React + Vite
+# THE GOLDEN PORTAL
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive 3D web experience exploring a mysterious golden portal, built using React and Three.js.
 
-Currently, two official plugins are available:
+## Features
+- Interactive 3D golden portal.
+- Animated concentric rings.
+- Dynamic particle effects.
+- Cinematic lighting and visual effects.
+- Interactive camera movement.
+- Audio integration.
+- Cursor trail effects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React
+- JavaScript
+- Vite
+- Three.js
+- React Three Fiber
+- CSS
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the ESLint configuration
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Purpose
+
+This project was developed as a personal exploration of interactive web development, 3D graphics, animations, and AI-assisted coding.
+
+## Developer
+
+BY Shaurya Srivastava
