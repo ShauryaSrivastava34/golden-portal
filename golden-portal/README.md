@@ -43,6 +43,6 @@ npm run dev
 
 This project was developed as a personal exploration of interactive web development, 3D graphics, animations, and AI-assisted coding.
 
-## Developer
+## Developed
 
-BY Shaurya Srivastava
+By Shaurya Srivastava
