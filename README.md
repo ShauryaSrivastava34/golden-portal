@@ -29,5 +29,4 @@ npm run dev
 Project Purpose
 This project was developed as a personal exploration of interactive web development, 3D graphics, animations, and AI-assisted coding.
 
-Developer
-BY Shaurya Srivastava
+Developed by Shaurya Srivastava
